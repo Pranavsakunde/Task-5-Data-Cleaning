@@ -1,16 +1,41 @@
-# Task-5-Data-Cleaning
-Performed data cleaning and preprocessing on a laptop dataset using Python to make it ready for analysis.
-Laptop Data Cleaning (Task 5)
+# Laptop Dataset — Data Cleaning and Preprocessing
 
-This project is part of my internship Task 5, where I performed data cleaning and preprocessing on a laptop dataset.
+A data-cleaning exercise focused on preparing a laptop product dataset for analysis.
 
- Key Tasks:
-- Cleaned column names  
-- Removed duplicates  
-- Handled missing values  
-- Converted price and RAM into numeric format  
+## Tasks documented
 
- Tools Used:
-- Python  
-- Google Colab  
-- Pandas  
+- Standardized column names.
+- Removed duplicate records.
+- Handled missing values.
+- Converted price and RAM fields into numeric formats.
+
+## Tools
+
+- Python
+- Pandas
+- Google Colab
+
+## Why these steps matter
+
+Inconsistent column names, duplicate records, missing values, and incorrectly typed numeric fields can distort analysis. Cleaning makes the dataset easier to validate and use in later exploratory analysis or reporting.
+
+## Recommended additions
+
+To make this a stronger portfolio case study, add:
+1. The dataset source and license.
+2. Original and cleaned row/column counts.
+3. A before-and-after data-quality summary.
+4. The exact missing-value and duplicate-handling decisions.
+5. The notebook or script used to reproduce the cleaning.
+6. A link to related exploratory analysis and dashboard work, if they use the same dataset.
+
+Do not report rows removed or values imputed unless those numbers are calculated from the actual notebook.
+
+## Skills practised
+
+- Data cleaning
+- Pandas
+- Missing-value handling
+- Duplicate detection
+- Data-type conversion
+- Reproducible preprocessing
